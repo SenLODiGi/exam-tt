@@ -1,0 +1,6 @@
+{
+  "name": "Exam Study Calendar",
+  "description": "An interactive study scheduler that syncs exam prep and task lists with Google Calendar and Google Tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
